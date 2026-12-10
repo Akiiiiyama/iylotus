@@ -338,7 +338,7 @@ Practice in a repository of your own, where mistakes don't get in anyone's way:
 3. **When things go wrong.** On purpose, create two branches that change the same line and ask the AI to explain the conflict before resolving it. Turn on main protection in the repository.
 4. **From merge to live.** In a project with automatic deploys, do the design review through a PR's preview link, and create a tag and a release after the merge.
 
-![Closing: each one on their own branch, everyone on the same main, with the sequence branch, commit, push, PR, merge and tag](/escritos/github-para-designers/09-resumo.jpg "The whole flow in one line.")
+![Closing: everyone on the same main, with the sequence branch, commit, push, PR, merge and tag](/escritos/github-para-designers/09-resumo.jpg "The whole flow in one line.")
 
 ## Takeaways
 
