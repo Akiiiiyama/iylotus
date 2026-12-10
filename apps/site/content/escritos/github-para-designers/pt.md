@@ -338,7 +338,7 @@ Pratique num repositório seu, onde errar não atrapalha ninguém:
 3. **Quando dá errado.** Crie de propósito duas branches que mudam a mesma linha e peça para a IA explicar o conflito antes de resolver. Ative a proteção da main no repositório.
 4. **Do merge ao ar.** Num projeto com deploy automático, faça o design review pelo link de preview de um PR e crie uma tag e um release depois do merge.
 
-![Fechamento: cada um na sua branch, todo mundo na mesma main, com a sequência branch, commit, push, PR, merge e tag](/escritos/github-para-designers/09-resumo.jpg "O fluxo inteiro numa linha.")
+![Fechamento: todo mundo na mesma main, com a sequência branch, commit, push, PR, merge e tag](/escritos/github-para-designers/09-resumo.jpg "O fluxo inteiro numa linha.")
 
 ## Para levar
 
